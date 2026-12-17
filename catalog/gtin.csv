@@ -1,4 +1,4 @@
-# pillbox-gtin version=2026-11-27 count=61637
+# pillbox-gtin version=2026-12-09 count=61637
 #
 # Штрихкоды упаковок. Собирается скриптом tools/extract_esklp.py —
 # правьте исходники, а не этот файл.
